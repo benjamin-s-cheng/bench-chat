@@ -9,3 +9,7 @@ npm test
 ```
 
 "rewrite this note" goes to the scribe. "plan the firing" goes to the planner. An import error goes to the debugger.
+
+## Framework modules
+
+React panels live in the desk folder. Each one drafts a row locally and runs the refusal policy before showing a note. The first five seeded rows are listed under the form.
